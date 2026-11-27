@@ -46,9 +46,12 @@ export async function Pie({ negocio, contacto, redes, enlaces }: Props) {
           <BotonLlamada telefono={contacto.telefono} className="flex min-h-11 items-center font-semibold no-underline hover:underline">
             {telefonoVisible(contacto.telefono)}
           </BotonLlamada>
-          <a href={`mailto:${contacto.email}`} className="flex min-h-11 items-center underline [overflow-wrap:anywhere]">
-            {contacto.email}
-          </a>
+          {/* Email provisional (dominio .example): no se pinta hasta tener el real. */}
+          {!contacto.email.endsWith(".example") && (
+            <a href={`mailto:${contacto.email}`} className="flex min-h-11 items-center underline [overflow-wrap:anywhere]">
+              {contacto.email}
+            </a>
+          )}
           <p>{direccionLinea(d)}</p>
         </div>
         <div className="flex flex-col gap-1.5 text-base">

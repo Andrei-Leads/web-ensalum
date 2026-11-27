@@ -1,7 +1,7 @@
 # carpinteria-metalica-8 «Taller de siempre»: pasar a cliente real
 
 > **Estado de esta web (27/11/2026):** demo para Ensalum (Ensamblado del Aluminio, S.L., Badalona) con sus datos y 38 fotos de su ficha de Google (`public/fotos/`, `origen: "ficha-google"`; sin las fotos de stock de operarios).
-> **Antes de publicar con `seo.indexar: true`:** confirmar el permiso para usar esas fotos y sustituir los datos PROVISIONALES: móvil/WhatsApp (hoy el fijo 933 83 96 53) y email (`info@ensalum.example`). Razón social y CIF (B61033833) y el año 1996 salen del registro mercantil (empresia.es).
+> **Antes de publicar con `seo.indexar: true`:** confirmar el permiso para usar esas fotos y sustituir el email PROVISIONAL (`info@ensalum.example`; el pie y `/contacto` no lo pintan mientras acabe en `.example`, las legales de core sí). WhatsApp: 676 46 82 72 (dado por el negocio); «Llamar» usa el fijo de la ficha, 933 83 96 53. Razón social y CIF (B61033833) y el año 1996 salen del registro mercantil (empresia.es).
 > **Sin etiquetas de origen** (decisión de Ysst, 26/11/2026). Única foto de IA: Reparaciones (`/ejemplo/taller-manos.jpg`). Sin `valoracion` (media 3,8): solo 5 reseñas de 5 estrellas.
 
 Template de carpintería metálica (tipo proyecto) para un taller familiar de cerrajería metálica y persianas. Es un álbum del taller: collage orgánico de la nave y de una obra en el hero, «El taller» (años, equipo e historia) como sección estrella y un configurador de tres toques que deja el WhatsApp escrito.

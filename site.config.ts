@@ -1,6 +1,6 @@
 // Demo para Ensalum (Ensamblado del Aluminio, S.L.), Badalona. Datos y fotos de su ficha de Google (27/11/2026);
-// razón social, CIF y año de fundación, del registro mercantil (empresia.es). PENDIENTE con el cliente: móvil/WhatsApp
-// y email (provisionales) y permiso para usar las fotos de su ficha antes de publicar con indexar: true.
+// razón social, CIF y año de fundación, del registro mercantil (empresia.es). PENDIENTE con el cliente: el
+// email (provisional) y permiso para usar las fotos de su ficha antes de publicar con indexar: true.
 import { defineSiteConfig } from "@andrei-leads/core";
 
 const g = "ficha-google" as const;
@@ -17,8 +17,8 @@ export default defineSiteConfig({
   },
   contacto: {
     telefono: "+34933839653", // fijo de la ficha de Google
-    whatsapp: "+34933839653", // PROVISIONAL: falta el móvil/WhatsApp del negocio
-    email: "info@ensalum.example", // PROVISIONAL: falta el email del negocio
+    whatsapp: "+34676468272", // móvil/WhatsApp que dio el negocio
+    email: "info@ensalum.example", // PROVISIONAL: falta el email (la web no lo pinta mientras acabe en .example; las legales de core sí)
     direccion: { calle: "Carrer del General Weyler, 117", cp: "08912", ciudad: "Badalona", provincia: "Barcelona" },
     horario: [
       { dias: ["lunes", "martes", "miercoles", "jueves", "viernes"], abre: "08:00", cierra: "13:30" },

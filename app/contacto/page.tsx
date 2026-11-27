@@ -52,6 +52,7 @@ export default function Page() {
               Llamar al taller
             </BotonLlamada>
           </li>
+          {!contacto.email.endsWith(".example") && (
           <li className={cn(TARJETA, "rounded-[28px_8px_28px_28px] bg-superficie")}>
             <h2 className={CLAVE}>Email</h2>
             <p className={LINEA}>{contacto.email}</p>
@@ -59,6 +60,7 @@ export default function Page() {
               Escribir un email
             </a>
           </li>
+          )}
           <li className={cn(TARJETA, "rounded-guijarro-2 bg-alterna")}>
             <h2 className={CLAVE}>El taller</h2>
             <p className={LINEA}>
